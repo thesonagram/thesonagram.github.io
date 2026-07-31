@@ -41,6 +41,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://thesonagram.github.io/books/book-of-the-month.html</loc>
+    <lastmod>2026-07-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://thesonagram.github.io/books/sample-book.html</loc>
     <lastmod>2026-07-31</lastmod>
     <priority>0.7</priority>
@@ -51,7 +56,27 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesonagram.github.io/travel/sample-destination.html</loc>
+    <loc>https://thesonagram.github.io/travel/bilbao.html</loc>
+    <lastmod>2026-07-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thesonagram.github.io/travel/greece.html</loc>
+    <lastmod>2026-07-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thesonagram.github.io/travel/kerala.html</loc>
+    <lastmod>2026-07-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thesonagram.github.io/travel/thailand.html</loc>
+    <lastmod>2026-07-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thesonagram.github.io/travel/vietnam.html</loc>
     <lastmod>2026-07-31</lastmod>
     <priority>0.7</priority>
   </url>
