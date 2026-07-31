@@ -2,6 +2,10 @@
 # Never commit these. Keeps private material out of a public repository.
 # ---------------------------------------------------------------------------
 
+# Private maintenance guide — kept locally, never published to GitHub
+MAINTENANCE.md
+README.md
+
 # Drafts and private notes
 /drafts/
 *.draft.html
