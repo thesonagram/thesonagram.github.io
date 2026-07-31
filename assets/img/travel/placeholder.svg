@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Travel photograph placeholder">
+  <rect width="800" height="600" fill="#e3eaee"/>
+  <path d="M0 430l190-160 150 125 165-190 295 250v145H0z" fill="#c3d2da"/>
+  <circle cx="638" cy="128" r="52" fill="#d5e0e6"/>
+  <text x="400" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#7f929e" text-anchor="middle">Travel photograph</text>
+</svg>

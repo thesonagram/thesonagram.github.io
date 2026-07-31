@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Bilbao, and learning to read a new city",
+    "url": "travel/bilbao.html",
+    "date": "2026-05-10",
+    "image": "assets/img/travel/placeholder.svg",
+    "alt": "Placeholder image for Bilbao",
+    "tags": ["spain", "europe"],
+    "summary": "Notes on the city I now live in — the river, the Casco Viejo, and what it is like to arrive somewhere as a resident rather than a visitor.",
+    "draft": false
+  },
+  {
+    "title": "Greece: islands, ruins and slow afternoons",
+    "url": "travel/greece.html",
+    "date": "2025-09-12",
+    "image": "assets/img/travel/placeholder.svg",
+    "alt": "Placeholder image for Greece",
+    "tags": ["greece", "europe"],
+    "summary": "What I remember most about Greece is not the monuments but the pace — and how much of childhood happens outdoors and in public there.",
+    "draft": false
+  },
+  {
+    "title": "Vietnam, north to south",
+    "url": "travel/vietnam.html",
+    "date": "2024-11-05",
+    "image": "assets/img/travel/placeholder.svg",
+    "alt": "Placeholder image for Vietnam",
+    "tags": ["vietnam", "asia"],
+    "summary": "Hanoi to the Mekong: street kitchens, motorbike traffic as a kind of choreography, and the children playing in every available corner.",
+    "draft": false
+  },
+  {
+    "title": "Thailand: temples, markets and the sea",
+    "url": "travel/thailand.html",
+    "date": "2024-10-20",
+    "image": "assets/img/travel/placeholder.svg",
+    "alt": "Placeholder image for Thailand",
+    "tags": ["thailand", "asia"],
+    "summary": "A first trip to Thailand — what surprised me, what I would do differently, and the food I still think about.",
+    "draft": false
+  },
+  {
+    "title": "Kerala: going home",
+    "url": "travel/kerala.html",
+    "date": "2024-04-15",
+    "image": "assets/img/travel/placeholder.svg",
+    "alt": "Placeholder image for Kerala",
+    "tags": ["india", "asia"],
+    "summary": "Backwaters, monsoon light and the particular experience of travelling in the place you are from.",
+    "draft": false
+  }
+]

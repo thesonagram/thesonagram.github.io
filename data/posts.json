@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Welcome — why I started writing here",
+    "url": "posts/2026-07-31-welcome.html",
+    "date": "2026-07-31",
+    "tags": ["personal"],
+    "summary": "A short introduction to this site: research on early childhood, the books I read, and the places I travel — and why those three belong together.",
+    "draft": false
+  },
+  {
+    "title": "What we lose when children stop playing outside",
+    "url": "posts/2026-06-18-play-spaces.html",
+    "date": "2026-06-18",
+    "tags": ["early-childhood", "research"],
+    "summary": "Notes from my work on play environments: why a well-designed play space is a research question, not just a design brief.",
+    "draft": true
+  }
+]

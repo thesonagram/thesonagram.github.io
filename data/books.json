@@ -1,0 +1,24 @@
+[
+  {
+    "title": "Book of the Month — title goes here",
+    "author": "Author Name",
+    "url": "books/book-of-the-month.html",
+    "date": "2026-07-01",
+    "cover": "assets/img/books/placeholder.svg",
+    "rating": 5,
+    "tags": ["featured", "non-fiction"],
+    "summary": "This month's pick and why it stayed with me.",
+    "draft": false
+  },
+  {
+    "title": "Sample review — replace with a book you have read",
+    "author": "Author Name",
+    "url": "books/sample-book.html",
+    "date": "2026-06-10",
+    "cover": "assets/img/books/placeholder.svg",
+    "rating": 4,
+    "tags": ["early-childhood", "non-fiction"],
+    "summary": "A one-paragraph note on what the book argues and what stayed with you.",
+    "draft": false
+  }
+]
