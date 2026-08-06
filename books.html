@@ -59,15 +59,19 @@
     <div class="card">
       <div class="book-header">
         <span class="shot book-cover">
-          <img src="assets/img/books/spanishlovedeception.jpg" alt="Cover of this month's book" width="300" height="400">
+          <!-- To use a real cover: save it as assets/img/books/piranesi.jpg and
+               change the src below to assets/img/books/piranesi.jpg -->
+          <img src="assets/img/books/placeholder.svg" alt="Cover of Piranesi by Susanna Clarke" width="300" height="400">
         </span>
         <div>
-          <div class="meta"><time datetime="2026-07-01">July 2026</time><span class="tag">Book of the month</span></div>
-          <h3>The Spanish Love Deception</h3>
-          <p class="author text-muted">Elena Armas &middot; Atria Books, 2021</p>
-          <p class="rating" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;</p>
+          <div class="meta"><time datetime="2026-08-01">August 2026</time><span class="tag">Book of the month</span></div>
+          <h3>Piranesi</h3>
+          <p class="author text-muted">Susanna Clarke &middot; Bloomsbury, 2020</p>
+          <p class="rating" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
 
-          <p>I picked this one for July because it feels like the perfect summer romance,light, heartwarming, and impossible to put down. Even though it follows familiar rom-com tropes, it somehow makes them feel fresh through its witty banter, slow-burn chemistry, and emotionally satisfying romance.</p>
+          <p>If you have ever wanted a book that lets you escape reality while still leaving you with
+            profound questions to think about, this is it. Piranesi asks what makes us who we are &mdash;
+            our memories, the places we inhabit, or the stories we tell ourselves.</p>
 
           <p><a href="books/book-of-the-month.html">Read the full review &rarr;</a></p>
         </div>
@@ -78,13 +82,14 @@
   <!-- ============ REVIEWS ============ -->
   <section class="section">
     <div class="section-head"><h2>Reviews</h2></div>
+    <!-- Each button's data-cat must match a tag used in data/books.json,
+         otherwise the filter will show nothing. -->
     <div class="filters" data-filter-target="#books-feed">
       <button type="button" data-cat="all" aria-pressed="true">All</button>
-      <button type="button" data-cat="early-childhood" aria-pressed="false">Early childhood</button>
-      <button type="button" data-cat="non-fiction" aria-pressed="false">Non-fiction</button>
       <button type="button" data-cat="fiction" aria-pressed="false">Fiction</button>
-      <button type="button" data-cat="memoir" aria-pressed="false">Memoir</button>
-      <button type="button" data-cat="translation" aria-pressed="false">In translation</button>
+      <button type="button" data-cat="non-fiction" aria-pressed="false">Non-fiction</button>
+      <button type="button" data-cat="ethnography" aria-pressed="false">Ethnography</button>
+      <button type="button" data-cat="romance" aria-pressed="false">Romance</button>
     </div>
     <div class="book-grid" id="books-feed" data-feed="data/books.json" data-layout="books"></div>
   </section>
@@ -101,9 +106,9 @@
         <h3>Understanding how children think</h3>
         <p class="text-muted"><small>For parents, teachers and anyone curious</small></p>
         <ul>
-          <li> <em> The Whole-Brain Child: 12 Revolutionary Strategies to Nurture Your Child's Developing Mind </em> &mdash; Daniel J seigel and Tina Payne Bryson</li> 
-          <li> <em>  The scientist in the crib </em> &mdash; Alison Gopnik</li>
-          <li>  <em> Mind in society : the development of higher psychological processes</em> &mdash; Lev Vygotsky</li>
+          <li><em>The Whole-Brain Child: 12 Revolutionary Strategies to Nurture Your Child&rsquo;s Developing Mind</em> &mdash; Daniel J. Siegel and Tina Payne Bryson</li>
+          <li><em>The Scientist in the Crib</em> &mdash; Alison Gopnik</li>
+          <li><em>Mind in Society: The Development of Higher Psychological Processes</em> &mdash; Lev Vygotsky</li>
         </ul>
       </article>
 
@@ -111,34 +116,21 @@
         <h3>Starting out in research</h3>
         <p class="text-muted"><small>What I recommend to my students</small></p>
         <ul>
-          <li> <em>  Research Design: Qualitative, Quantitative, and Mixed Methods Approaches</em> &mdash; David Creswell and John W. Creswell </li>
-          <li> <em>  Freedom from the Known </em> &mdash; Jiddu Krishnamurti</li>
-          <li> <em>  Doing Research with Children </em> &mdash; Anne D Greig, Jayn Taylor, and Tommy MacKay</li>
+          <li><em>Research Design: Qualitative, Quantitative, and Mixed Methods Approaches</em> &mdash; John W. Creswell and J. David Creswell</li>
+          <li><em>Freedom from the Known</em> &mdash; Jiddu Krishnamurti</li>
+          <li><em>Doing Research with Children</em> &mdash; Anne D. Greig, Jayne Taylor and Tommy MacKay</li>
         </ul>
       </article>
-
-
-      <!--  <article class="card"> -->
-        <!-- <h3>Books set where I have travelled</h3> --> 
-        <!-- <p class="text-muted"><small>Vietnam, Thailand, Greece, Spain, India</small></p> -->
-        <!-- <ul> -->
-         <!-- <li>EDIT: <em>Title</em> &mdash; Author</li> -->
-          <!-- <li>EDIT: <em>Title</em> &mdash; Author</li> -->
-         <!-- <li>EDIT: <em>Title</em> &mdash; Author</li> -->
-        <!-- </ul> -->
-      <!-- </article> -->
 
       <article class="card">
         <h3>Writing from India, in translation</h3>
         <p class="text-muted"><small>Including Malayalam</small></p>
         <ul>
-          <li><em>  The God of Small Things </em> &mdash; Arundhati Roy</li>
-          <li> <em>  A Suitable Boy </em> &mdash; Vikram Seth</li>
-          <li> <em>  The White Tiger </em> &mdash; Aravind Adiga</li>
-	 <li> <em>  Train to Pakistan  </em> &mdash; Khushwant Singh</li>
-	 <li> <em> Khasakkinte Itihasam  </em> &mdash; O. V. Vijayan </li>
-
-
+          <li><em>The God of Small Things</em> &mdash; Arundhati Roy</li>
+          <li><em>A Suitable Boy</em> &mdash; Vikram Seth</li>
+          <li><em>The White Tiger</em> &mdash; Aravind Adiga</li>
+          <li><em>Train to Pakistan</em> &mdash; Khushwant Singh</li>
+          <li><em>Khasakkinte Itihasam</em> &mdash; O. V. Vijayan</li>
         </ul>
       </article>
 
@@ -146,11 +138,10 @@
         <h3>Stories worth telling out loud</h3>
         <p class="text-muted"><small>Folk tales, oral traditions, picture books</small></p>
         <ul>
-          <li> <em> The Unboy Boy </em> &mdash; Richa Jha</li>
-          <li> <em>  Folktales from India: A Selection of Oral Tales from Twenty-two Languages (The Pantheon Fairy Tale and Folklore Library) </em> &mdash; A. K. Ramanujan</li>
-          <li> <em> Tiger on a Tree </em> &mdash; Anushka Ravishankar</li>
-          <li> <em>  The Ammuchi Puchi  </em> &mdash; Sharanya Manivannan and illustrated by Nerina Canzi </li>
-
+          <li><em>The Unboy Boy</em> &mdash; Richa Jha</li>
+          <li><em>Folktales from India: A Selection of Oral Tales from Twenty-Two Languages</em> &mdash; A. K. Ramanujan</li>
+          <li><em>Tiger on a Tree</em> &mdash; Anushka Ravishankar</li>
+          <li><em>The Ammuchi Puchi</em> &mdash; Sharanya Manivannan, illustrated by Nerina Canzi</li>
         </ul>
       </article>
 
@@ -158,12 +149,11 @@
         <h3>Short books for a long journey</h3>
         <p class="text-muted"><small>Under 200 pages, read in one sitting</small></p>
         <ul>
-          <li>  <em> The Little Prince </em> &mdash; Antoine de Saint-Exupéry</li>
-          <li> <em>  Animal Farm </em> &mdash; George Orwell</li>
-          <li> <em>  The Metamorphosis </em> &mdash; Franz Kafka </li>
-          <li> <em>  The Alchemist </em> &mdash; Paulo Coelho </li>
-          <li><em> The Blue Umbrella  </em> &mdash; Ruskin Bond </li>
-
+          <li><em>The Little Prince</em> &mdash; Antoine de Saint-Exup&eacute;ry</li>
+          <li><em>Animal Farm</em> &mdash; George Orwell</li>
+          <li><em>The Metamorphosis</em> &mdash; Franz Kafka</li>
+          <li><em>The Alchemist</em> &mdash; Paulo Coelho</li>
+          <li><em>The Blue Umbrella</em> &mdash; Ruskin Bond</li>
         </ul>
       </article>
 
@@ -175,15 +165,13 @@
     <h2>Favourites</h2>
     <p class="text-muted">The ones I reread, press on people, and would take with me anywhere.</p>
     <ul>
-      <li><strong> <em>  Pride and Prejudice </em></strong> &mdash; Jane Austen. </li>
-      <li><strong>EDIT: <em>Title</em></strong> &mdash; Author.
-        One line on why it matters to you.</li>
-      <li><strong>EDIT: <em>Title</em></strong> &mdash; Author.
-        One line on why it matters to you.</li>
-      <li><strong>EDIT: <em>Title</em></strong> &mdash; Author.
-        One line on why it matters to you.</li>
-      <li><strong>EDIT: <em>Title</em></strong> &mdash; Author.
-        One line on why it matters to you.</li>
+      <li><strong><em>Pride and Prejudice</em></strong> &mdash; Jane Austen</li>
+      <li><strong><em>Man&rsquo;s Search for Meaning</em></strong> &mdash; Viktor E. Frankl</li>
+      <li><strong><em>Tuesdays with Morrie</em></strong> &mdash; Mitch Albom</li>
+      <li><strong><em>Anxious People</em></strong> &mdash; Fredrik Backman</li>
+      <li><strong><em>Pachinko</em></strong> &mdash; Min Jin Lee</li>
+      <li><strong><em>The Handmaid&rsquo;s Tale</em></strong> &mdash; Margaret Atwood</li>
+      <li><strong><em>The Book Thief</em></strong> &mdash; Markus Zusak</li>
     </ul>
   </section>
 
@@ -191,8 +179,8 @@
   <section class="section">
     <h2>Currently reading</h2>
     <ul>
-      <li>EDIT: <em>Title</em> &mdash; Author</li>
-      <li>EDIT: <em>Title</em> &mdash; Author</li>
+      <li><em>The Greek Achievement: The Foundation of the Western World</em> &mdash; Charles Freeman</li>
+      <li><em>The Goldfinch</em> &mdash; Donna Tartt</li>
     </ul>
   </section>
 
