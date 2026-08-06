@@ -30,11 +30,13 @@
     <lastmod>2026-07-31</lastmod>
     <priority>0.9</priority>
   </url>
+  <!-- DISABLED: Resources page is hidden. Delete this comment wrapper to restore it.
   <url>
     <loc>https://thesonagram.github.io/resources.html</loc>
     <lastmod>2026-07-31</lastmod>
     <priority>0.6</priority>
   </url>
+  -->
   <url>
     <loc>https://thesonagram.github.io/contact.html</loc>
     <lastmod>2026-07-31</lastmod>
