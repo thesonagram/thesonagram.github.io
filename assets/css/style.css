@@ -232,8 +232,6 @@ main { display: block; padding-block: var(--s7) var(--s8); min-height: 60vh; }
    7. HERO / INTRO (home page)
    -------------------------------------------------------------------------- */
 .hero { display: grid; grid-template-columns: 200px 1fr; gap: var(--s7); align-items: start; margin-bottom: var(--s8); }
-/* Text-only hero (no portrait) — single column, comfortable reading width */
-.hero-text { grid-template-columns: 1fr; max-width: 68ch; }
 .hero .shot { border-radius: 50%; aspect-ratio: 1; }
 .hero .shot img { width: 100%; height: 100%; object-fit: cover; }
 .hero h1 { margin-bottom: var(--s3); }
