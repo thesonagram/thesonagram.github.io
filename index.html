@@ -7,14 +7,14 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light dark">
 
-<title>Treasa Sona Almeida — Child Development Researcher</title>
-<meta name="description" content="Treasa Sona Almeida is a mixed-methods child development researcher based in Bilbao, working on play environments, storytelling and early childhood education. Research, book reviews and travel writing.">
+<title>Treasa Sona Almeida — Books, Travel & Research</title>
+<meta name="description" content="Book reviews and reading lists, travel writing from Vietnam, Thailand, Greece, India and Spain, and research on play, storytelling and early childhood education.">
 <link rel="canonical" href="https://thesonagram.github.io/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Treasa Sona Almeida">
-<meta property="og:title" content="Treasa Sona Almeida — Child Development Researcher">
-<meta property="og:description" content="Treasa Sona Almeida is a mixed-methods child development researcher based in Bilbao, working on play environments, storytelling and early childhood education. Research, book reviews and travel writing.">
+<meta property="og:title" content="Treasa Sona Almeida — Books, Travel & Research">
+<meta property="og:description" content="Book reviews and reading lists, travel writing, and research on play, storytelling and early childhood education.">
 <meta property="og:url" content="https://thesonagram.github.io/">
 <meta name="twitter:card" content="summary">
 
@@ -24,16 +24,11 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person",
  "name":"Treasa Sona Almeida",
- "jobTitle":"Child Development Researcher",
- "description":"Mixed-methods researcher in child development and early childhood education.",
+ "description":"Writing about books, travel and research in early childhood education.",
  "url":"https://thesonagram.github.io",
- "address":{"@type":"PostalAddress","addressLocality":"Bilbao","addressRegion":"Bizkaia","addressCountry":"ES"},
- "alumniOf":[{"@type":"CollegeOrUniversity","name":"St. Teresa's College, Mahatma Gandhi University"}],
- "knowsAbout":["Child Development","Early Childhood Education","Play-based learning","Research methods"],
+ "knowsAbout":["Books","Reading","Travel writing","Child Development","Early Childhood Education"],
  "sameAs":["https://orcid.org/0000-0002-3217-2849",
-           "https://www.linkedin.com/in/sona-almeida-90012a1b0",
-           "https://www.instagram.com/thesonagram/"],
- "identifier":{"@type":"PropertyValue","propertyID":"ORCID","value":"https://orcid.org/0000-0002-3217-2849"}}
+           "https://www.instagram.com/thesonagram/"]}
 </script>
 </head>
 <body>
@@ -47,15 +42,10 @@
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="research.html">Research</a></li>
         <li><a href="books.html">Books</a></li>
         <li><a href="travel.html">Travel</a></li>
         <li><a href="blog.html">Blog</a></li>
-        <!-- DISABLED: Resources page is hidden from the menu.
-             To re-enable, delete this comment wrapper (the line above and the line below).
-             See MAINTENANCE.md, section "Hiding a page from the site".
-        <li><a href="resources.html">Resources</a></li>
-        -->
+        <li><a href="research.html">Research</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
@@ -65,23 +55,35 @@
 <main id="main">
 <div class="wrap">
 
-  <section class="hero">
-    <!-- Profile photograph. Replace the file and update width/height if you change it. -->
-    <div class="shot">
-      <img src="assets/img/profile/sona-almeida.jpg" alt="Portrait of Treasa Sona Almeida" width="800" height="800" fetchpriority="high">
-    </div>
+  <section class="hero hero-text">
     <div>
       <h1>Treasa Sona Almeida</h1>
-      <p class="role">Child Development Researcher<br>
-        <span class="text-muted">Bilbao, Bizkaia, Spain</span></p>
-      <p class="lede">I study how young children learn in the settings they actually inhabit &mdash;
-        play spaces, stories, classrooms and streets. My research uses mixed methods, and I have
-        spent four years teaching research methods and human development theory at university level.</p>
-      <p class="lede">Alongside the research, I write here about the books I read and the places
-        I travel. The three overlap more often than you would expect.</p>
-      <p><a class="btn" href="about.html">More about me</a>
-         <a class="btn btn-ghost" href="research.html">Research &amp; publications</a></p>
+      <p class="lede">I read a great deal, I travel when I can, and I write about both here &mdash;
+        a book of the month, reviews as I finish things, themed reading lists, and notes from the
+        places I have been.</p>
+      <p class="lede">I am also a researcher in child development and early childhood education.
+        The three overlap more often than you would expect: a good novel will teach you something
+        about how children see that no instrument will capture, and what I notice first in a new
+        city is where the children are allowed to play.</p>
+      <p><a class="btn" href="books.html">Books &amp; reviews</a>
+         <a class="btn btn-ghost" href="travel.html">Travel writing</a></p>
     </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>From the bookshelf</h2>
+      <a href="books.html">All books &rarr;</a>
+    </div>
+    <div class="book-grid" data-feed="data/books.json" data-layout="books" data-limit="3"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Recent travels</h2>
+      <a href="travel.html">All travel &rarr;</a>
+    </div>
+    <div class="gallery" data-feed="data/travel.json" data-layout="gallery" data-limit="3"></div>
   </section>
 
   <section class="section">
@@ -99,17 +101,6 @@
     </div>
     <ul class="pub-list" data-feed="data/publications.json" data-layout="publications" data-limit="3"></ul>
   </section>
-
-  <div class="grid grid-2 section">
-    <section>
-      <div class="section-head"><h2>From the bookshelf</h2><a href="books.html">All &rarr;</a></div>
-      <div class="book-grid" data-feed="data/books.json" data-layout="books" data-limit="3"></div>
-    </section>
-    <section>
-      <div class="section-head"><h2>Recent travels</h2><a href="travel.html">All &rarr;</a></div>
-      <div class="gallery" data-feed="data/travel.json" data-layout="gallery" data-limit="2"></div>
-    </section>
-  </div>
 
 </div>
 </main>
